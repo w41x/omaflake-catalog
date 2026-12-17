@@ -102,7 +102,8 @@
           "size": 1289,
           "sha256": "dd28dfa1673e109f36bdf4c01825f2546b6876a5959aac9e9e8345101aeef4b7"
         }
-      ]
+      ],
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgaQXuMr8edLVx+zXbCiJ5k1idkW\nYiqdxvKOOQhawgSUUAAAAIb21hZmxha2UAAAAAAAAABnNoYTUxMgAAAFMAAAALc3NoLWVk\nMjU1MTkAAABAcng3V1W1TRppqLnrvBT7VF4zXxgXn+jTejwMQtKCZyWHnnL24SdmPcscST\nuHMaf+/MjPXd/U/HkAkbK+giXzDQ==\n-----END SSH SIGNATURE-----\n"
     },
     {
       "id": "w41x.macos.office",
@@ -174,7 +175,8 @@
           "size": 1606,
           "sha256": "4b01606c6ae8817791ddbe7b7399f8b66f5ff789a6f93c46780376ce4e38b346"
         }
-      ]
+      ],
+      "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgaQXuMr8edLVx+zXbCiJ5k1idkW\nYiqdxvKOOQhawgSUUAAAAIb21hZmxha2UAAAAAAAAABnNoYTUxMgAAAFMAAAALc3NoLWVk\nMjU1MTkAAABA/wTuDP0W8SM8dvly+n1XxKFcgzMGJdvmvEjzVUra4vzlInW1MLZ6SI865d\nLw/aVKeDI7PezcGP4uyisiTQXfDg==\n-----END SSH SIGNATURE-----\n"
     }
   ],
   "modules": [],
