@@ -1,0 +1,9 @@
+# This source – what omaflake shows for it in the Recipes tab and in Settings → Sources.
+# How a catalog like this one works: https://github.com/omaflake/catalog/blob/main/FORKING.md
+
+name = "w41x"
+description = "Recipes by w41x for omaflake, built on the official modules."
+homepage = "https://github.com/w41x/omaflake-catalog"
+
+# Licenses a recipe here may use (SPDX identifiers); empty = any
+licenses = ["MIT"]

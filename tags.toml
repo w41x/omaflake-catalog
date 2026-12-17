@@ -1,0 +1,8 @@
+# The tags recipes here may use ([tags]) and looks ([looks]). Lowercase; English.
+
+[tags]
+music = "making and editing music"
+office = "office apps: documents, spreadsheets, presentations, mail"
+development = "for developing software"
+
+[looks]

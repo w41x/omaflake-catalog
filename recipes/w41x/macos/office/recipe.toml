@@ -1,0 +1,34 @@
+# Recipe macos/office – what is in it (modules), how it looks and which keys it uses, how a VM from it runs.
+# A recipe is data only; its modules come from the official catalog (omaflake/catalog).
+
+"$schema" = "https://omaflake.dev/schema/recipe/v2.json"
+author = "w41x"
+license = "MIT"
+description = "For work: minimal plus Microsoft 365 (Word, Excel, PowerPoint, Outlook, OneNote, Teams, OneDrive), Claude (the app and Claude Code), KeePassXC and Xcode. You sign in in the VM; the New VM form can fill in your e-mail address and tenant ID beforehand. Xcode: download it yourself once – the build says how."
+description_de = "Für die Arbeit: minimal plus Microsoft 365 (Word, Excel, PowerPoint, Outlook, OneNote, Teams, OneDrive), Claude (App und Claude Code), KeePassXC und Xcode. Du meldest dich in der VM an; das Formular „Neue VM“ kann E-Mail-Adresse und Tenant-ID vorab eintragen. Xcode: einmal selbst laden – der Build sagt, wie."
+tags = ["office", "development"]
+platform = "macos"
+systems = ["aarch64-darwin"]
+
+modules = [
+  "omaflake/desktop",
+  "omaflake/shell",
+  "omaflake/microsoft-365",
+  "omaflake/claude-desktop",
+  "omaflake/claude-code",
+  "omaflake/keepassxc",
+  "omaflake/xcode",
+]
+look = "omaflake/omaflake"          # suggested; the build may choose another installed look
+keymaps = ["omaflake/default"]
+
+[requirements]                     # the least a VM from it needs; a smaller profile gets a warning
+cpus = 4
+memory_gb = 16
+disk_gb = 160
+
+[vm]                               # how a VM from it runs
+display = "window"
+network = "shared"
+share = true
+ephemeral = false

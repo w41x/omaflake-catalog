@@ -1,0 +1,35 @@
+# Recipe macos/music – what is in it (modules), how it looks and which keys it uses, how a VM from it runs.
+# A recipe is data only; its modules come from the official catalog (omaflake/catalog).
+
+"$schema" = "https://omaflake.dev/schema/recipe/v2.json"
+author = "w41x"
+license = "MIT"
+description = "For making music: minimal plus Steinberg's Download Assistant (Cubase, Dorico, Nuendo … with your Steinberg ID), VLC and Google Drive – with sound, microphone and MIDI."
+description_de = "Zum Musikmachen: minimal plus Steinbergs Download Assistant (Cubase, Dorico, Nuendo … mit deiner Steinberg ID), VLC und Google Drive – mit Ton, Mikrofon und MIDI."
+tags = ["music"]
+platform = "macos"
+systems = ["aarch64-darwin"]
+
+modules = [
+  "omaflake/desktop",
+  "omaflake/shell",
+  "omaflake/steinberg",
+  "omaflake/vlc",
+  "omaflake/google-drive",
+]
+look = "omaflake/omaflake"          # suggested; the build may choose another installed look
+keymaps = ["omaflake/default"]
+
+[requirements]                     # the least a VM from it needs; a smaller profile gets a warning
+cpus = 4
+memory_gb = 16
+disk_gb = 200
+
+[vm]                               # how a VM from it runs
+display = "window"
+network = "shared"
+share = true
+ephemeral = false
+audio = true
+microphone = true
+midi = true

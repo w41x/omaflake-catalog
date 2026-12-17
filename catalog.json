@@ -1,0 +1,183 @@
+{
+  "$schema": "https://omaflake.dev/schema/catalog/v6.json",
+  "source": {
+    "name": "w41x",
+    "description": "Recipes by w41x for omaflake, built on the official modules.",
+    "homepage": "https://github.com/w41x/omaflake-catalog"
+  },
+  "capabilities": {
+    "desktop": {
+      "exclusive": true,
+      "description": "the graphical desktop: starts after login, opens a terminal and binds the desktop-wide keys of every module (launchers)"
+    },
+    "terminal": {
+      "exclusive": false,
+      "description": "a terminal program; one of them is what the desktop's terminal key opens"
+    },
+    "multiplexer": {
+      "exclusive": false,
+      "description": "panes, tabs and sessions inside a terminal"
+    },
+    "shell": {
+      "exclusive": true,
+      "description": "the user's interactive shell configuration"
+    },
+    "editor": {
+      "exclusive": false,
+      "description": "a text editor"
+    },
+    "default-editor": {
+      "exclusive": true,
+      "description": "the editor $EDITOR opens"
+    },
+    "pdf-viewer": {
+      "exclusive": false,
+      "description": "shows PDFs and reloads a PDF when it changes; the default for application/pdf"
+    }
+  },
+  "recipes": [
+    {
+      "id": "w41x.macos.music",
+      "author": "w41x",
+      "kind": "macos",
+      "name": "music",
+      "path": "recipes/w41x/macos/music",
+      "description": "For making music: minimal plus Steinberg's Download Assistant (Cubase, Dorico, Nuendo … with your Steinberg ID), VLC and Google Drive – with sound, microphone and MIDI.",
+      "descriptions": {
+        "de": "Zum Musikmachen: minimal plus Steinbergs Download Assistant (Cubase, Dorico, Nuendo … mit deiner Steinberg ID), VLC und Google Drive – mit Ton, Mikrofon und MIDI."
+      },
+      "tags": [
+        "music"
+      ],
+      "license": "MIT",
+      "lab": false,
+      "systems": [
+        "aarch64-darwin"
+      ],
+      "homepage": "",
+      "modules": [
+        {
+          "id": "omaflake/desktop"
+        },
+        {
+          "id": "omaflake/shell"
+        },
+        {
+          "id": "omaflake/steinberg"
+        },
+        {
+          "id": "omaflake/vlc"
+        },
+        {
+          "id": "omaflake/google-drive"
+        }
+      ],
+      "look": {
+        "id": "omaflake/omaflake"
+      },
+      "keymaps": [
+        {
+          "id": "omaflake/default"
+        }
+      ],
+      "requirements": {
+        "cpus": 4,
+        "memory_gb": 16,
+        "disk_gb": 200
+      },
+      "vm": {
+        "display": "window",
+        "network": "shared",
+        "share": true,
+        "ephemeral": false,
+        "audio": true,
+        "microphone": true,
+        "midi": true
+      },
+      "locales": {},
+      "version": "f656e2e46aa085931105a2bc30ceb000150867c9373db8d29bf67d64389bcdaa",
+      "files": [
+        {
+          "path": "recipe.toml",
+          "size": 1289,
+          "sha256": "dd28dfa1673e109f36bdf4c01825f2546b6876a5959aac9e9e8345101aeef4b7"
+        }
+      ]
+    },
+    {
+      "id": "w41x.macos.office",
+      "author": "w41x",
+      "kind": "macos",
+      "name": "office",
+      "path": "recipes/w41x/macos/office",
+      "description": "For work: minimal plus Microsoft 365 (Word, Excel, PowerPoint, Outlook, OneNote, Teams, OneDrive), Claude (the app and Claude Code), KeePassXC and Xcode. You sign in in the VM; the New VM form can fill in your e-mail address and tenant ID beforehand. Xcode: download it yourself once – the build says how.",
+      "descriptions": {
+        "de": "Für die Arbeit: minimal plus Microsoft 365 (Word, Excel, PowerPoint, Outlook, OneNote, Teams, OneDrive), Claude (App und Claude Code), KeePassXC und Xcode. Du meldest dich in der VM an; das Formular „Neue VM“ kann E-Mail-Adresse und Tenant-ID vorab eintragen. Xcode: einmal selbst laden – der Build sagt, wie."
+      },
+      "tags": [
+        "office",
+        "development"
+      ],
+      "license": "MIT",
+      "lab": false,
+      "systems": [
+        "aarch64-darwin"
+      ],
+      "homepage": "",
+      "modules": [
+        {
+          "id": "omaflake/desktop"
+        },
+        {
+          "id": "omaflake/shell"
+        },
+        {
+          "id": "omaflake/microsoft-365"
+        },
+        {
+          "id": "omaflake/claude-desktop"
+        },
+        {
+          "id": "omaflake/claude-code"
+        },
+        {
+          "id": "omaflake/keepassxc"
+        },
+        {
+          "id": "omaflake/xcode"
+        }
+      ],
+      "look": {
+        "id": "omaflake/omaflake"
+      },
+      "keymaps": [
+        {
+          "id": "omaflake/default"
+        }
+      ],
+      "requirements": {
+        "cpus": 4,
+        "memory_gb": 16,
+        "disk_gb": 160
+      },
+      "vm": {
+        "display": "window",
+        "network": "shared",
+        "share": true,
+        "ephemeral": false
+      },
+      "locales": {},
+      "version": "72d0c201ebb52dca237593a01aa394518c734435f25fde2c8b1548dc1a21b468",
+      "files": [
+        {
+          "path": "recipe.toml",
+          "size": 1606,
+          "sha256": "4b01606c6ae8817791ddbe7b7399f8b66f5ff789a6f93c46780376ce4e38b346"
+        }
+      ]
+    }
+  ],
+  "modules": [],
+  "keymaps": [],
+  "looks": []
+}
